@@ -120,30 +120,22 @@ A curated list of the best open-source automated payroll tax filing & calculatio
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The global payroll and HR compliance software market is valued at approximately **$23.4B–$25.6B (2025–2026)** and is projected to reach ~$40.7B by 2031 (~9.7% CAGR). Market structure is **hybrid**: **concentrated** at the global enterprise tier (dominated by ADP, Intuit, Paychex, Workday, and global EORs like Deel/Rippling), while remaining **moderately fragmented** at the SMB and regional/local tax compliance tier due to diverse country- and state-specific statutory mandates.
 
-* [Deel Automated Tax Filing & Global Payroll](https://deel.com) - Global payroll and Employer of Record (EOR) platform automating local statutory payroll tax calculations, withholdings, and government filings across 100+ countries.
-
-* [Check (Embedded Payroll & Tax Filing API)](https://checkhq.com) - Payroll-as-a-Service API infrastructure enabling software platforms to embed automated federal, state, and local payroll tax calculations, remittances, and W-2/941/940 filings.
-
-* [Avalara (Tax Compliance & 1099/W-9 Automation)](https://avalara.com) - Enterprise tax compliance automation suite offering W-9/W-8 collection, 1099 e-filing, sales/use tax, and global statutory compliance APIs.
-
-* [Symmetry Software (Symmetry Tax Engine)](https://symmetry.com) - Industry-standard payroll tax withholding engine and onboarding form platform (Form W-4 / state equivalents) powering accurate multi-jurisdiction payroll tax calculations.
-
-* [Greenshades](https://greenshades.com) - Automated payroll tax filing, year-end forms (W-2, 1099, 1095-C), and garnishment compliance platform integrating with major ERP and HCM systems.
-
-* [Sovos](https://sovos.com) - Global tax compliance and regulatory reporting software automating payroll tax withholding, 1099/ACA information reporting, and continuous e-filing mandates.
-
-* [Gusto (AutoPilot & Tax Filing)](https://gusto.com) - Cloud payroll and HR platform automatically calculating, paying, and filing federal, state, and local payroll taxes alongside W-2s and 1099s.
-
-* [Rippling Payroll & Tax Compliance](https://rippling.com) - Unified workforce platform automatically registering state tax accounts, calculating multi-state/global withholdings, and filing payroll taxes on schedule.
-
-* [ADP SmartCompliance & Tax Filing](https://adp.com) - Enterprise employment tax management service automating payroll tax deposits, quarterly/annual filings, agency notice resolution, and W-2 distribution.
-
-* [QuickBooks Payroll (Intuit)](https://intuit.com) - Integrated small-business payroll platform featuring automated tax calculations, electronic federal/state tax payments, e-filings, and tax penalty protection.
-
-* [Paychex Taxpay](https://paychex.com) - Automated payroll tax administration service handling tax calculations, timely agency deposits, and quarterly/year-end return filings.
-
-* [OnPay](https://onpay.com) - Cloud payroll platform for SMBs providing error-free automated federal, state, and local tax filings and year-end W-2/1099 reporting.
-
-* [Patriot Payroll (Full Service)](https://patriotsoftware.com) - Affordable online payroll software offering full-service tax calculation, deposit, and electronic filing across US jurisdictions.
+| Platform | Description | Company Size (Revenue / Valuation) | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- | :--- |
+| [ADP SmartCompliance & Tax Filing](https://adp.com) | Enterprise employment tax management service automating payroll tax deposits, quarterly/annual filings, agency notice resolution, and W-2 distribution. | ~$21.95B FY26 revenue (~$123B–$126B market cap) | ~$55–$90/mo base + $4–$7/employee (*ADP for One* from $500/yr) | No permanent free tier; periodic 2–3 month free processing promos for new switchers |
+| [QuickBooks Payroll (Intuit)](https://intuit.com) | Integrated small-business payroll platform featuring automated tax calculations, electronic federal/state tax payments, e-filings, and tax penalty protection. | ~$21.45B FY26 revenue (~$71B–$92B market cap) | $50/mo base + $7–$8/employee | 30-day free trial (with QuickBooks Online) |
+| [Paychex Taxpay](https://paychex.com) | Automated payroll tax administration service handling tax calculations, timely agency deposits, and quarterly/year-end return filings. | ~$6.51B FY26 revenue (~$41B–$42B market cap) | $39–$44/mo base + $5/employee | No permanent free tier; periodic promotional discounts via sales/partners |
+| [Deel Automated Tax Filing & Global Payroll](https://deel.com) | Global payroll and Employer of Record (EOR) platform automating local statutory payroll tax calculations, withholdings, and government filings across 100+ countries. | ~$1.5B ARR ($17.3B valuation) | $29/employee/mo (Global Payroll); $49/contractor/mo; $599/mo (EOR) | Free HRIS plan for small teams (no free trial for paid payroll tiers) |
+| [Rippling Payroll & Tax Compliance](https://rippling.com) | Unified workforce platform automatically registering state tax accounts, calculating multi-state/global withholdings, and filing payroll taxes on schedule. | $1B+ ARR ($16.8B valuation) | $8–$10/user/mo platform base + payroll module fees | No free tier or payroll trial (sandbox/demo via sales) |
+| [Gusto (AutoPilot & Tax Filing)](https://gusto.com) | Cloud payroll and HR platform automatically calculating, paying, and filing federal, state, and local payroll taxes alongside W-2s and 1099s. | $1B+ revenue ($9.3B valuation) | $35–$50/mo base + $6–$8/employee ($35 + $6/person Contractor Only) | Free to set up and explore indefinitely; billed only when running first payroll |
+| [Avalara (Tax Compliance & 1099/W-9 Automation)](https://avalara.com) | Enterprise tax compliance automation suite offering W-9/W-8 collection, 1099 e-filing, sales/use tax, and global statutory compliance APIs. | ~$790M+ revenue ($8.4B acquisition valuation) | $119+ (License Guidance); $403/location (Registration); volume-tiered AvaTax | 90-day developer/partner free trial (up to 1,000 transactions) |
+| [Sovos](https://sovos.com) | Global tax compliance and regulatory reporting software automating payroll tax withholding, 1099/ACA information reporting, and continuous e-filing mandates. | ~$200M–$300M+ est. revenue ($1B+ valuation) | Enterprise quote-based (standalone reporting tools from ~$50–$100/filing) | 7-day free trial on select self-service reporting tools; demo for enterprise suite |
+| [Check (Embedded Payroll & Tax Filing API)](https://checkhq.com) | Payroll-as-a-Service API infrastructure enabling software platforms to embed automated federal, state, and local payroll tax calculations, remittances, and W-2/941/940 filings. | ~$20M–$25M est. revenue ($725M valuation) | Developer/platform API tiering (contact sales; embedded partner model) | Free developer sandbox environment for API integration testing |
+| [OnPay](https://onpay.com) | Cloud payroll platform for SMBs providing error-free automated federal, state, and local tax filings and year-end W-2/1099 reporting. | ~$25M–$30M est. revenue (~$280M–$300M est. valuation) | $49/mo base + $6/person | 1-month (30-day) free trial |
+| [Patriot Payroll (Full Service)](https://patriotsoftware.com) | Affordable online payroll software offering full-service tax calculation, deposit, and electronic filing across US jurisdictions. | ~$28M–$31M+ est. revenue ($200M+ valuation) | $37/mo base + $5/worker (Full Service; $17 + $4 for Basic) | 30-day free trial (no credit card required) |
+| [Greenshades](https://greenshades.com) | Automated payroll tax filing, year-end forms (W-2, 1099, 1095-C), and garnishment compliance platform integrating with major ERP and HCM systems. | ~$24M–$28M est. revenue (PE-backed, undisclosed valuation) | $4–$6/employee/mo (HR modules) + state tax filing packages | No free tier or self-serve trial; guided demo via sales |
+| [Symmetry Software (Symmetry Tax Engine)](https://symmetry.com) | Industry-standard payroll tax withholding engine and onboarding form platform (Form W-4 / state equivalents) powering accurate multi-jurisdiction payroll tax calculations. | ~$3M–$5M+ est. ARR (Privately held) | API volume/enterprise quote-based | Requestable developer sandbox & test environment (no public self-serve trial) |
